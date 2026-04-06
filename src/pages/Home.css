@@ -1,0 +1,148 @@
+.home {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.home-header {
+  margin-bottom: 1.5rem;
+}
+
+.result-count {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.result-count strong {
+  color: #111827;
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem 0;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.job-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s;
+}
+
+.job-card:hover {
+  border-color: #185fa5;
+}
+
+.job-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.job-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.job-company {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.job-type {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.job-type.fulltime  { background: #E6F1FB; color: #0C447C; }
+.job-type.internship { background: #E1F5EE; color: #085041; }
+.job-type.contract  { background: #FAEEDA; color: #633806; }
+
+.job-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-tag {
+  font-size: 11px;
+  padding: 3px 9px;
+  background: #f3f4f6;
+  color: #374151;
+  border-radius: 4px;
+}
+
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.job-salary {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.apply-btn {
+  font-size: 12px;
+  padding: 6px 16px;
+  background: #185fa5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.apply-btn:hover {
+  background: #1a6fbe;
+}
+.load-more-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.load-more-btn {
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #185fa5;
+  background: #fff;
+  border: 1.5px solid #185fa5;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.load-more-btn:hover {
+  background: #185fa5;
+  color: #fff;
+}
+
+.all-loaded {
+  font-size: 13px;
+  color: #9ca3af;
+  text-align: center;
+}
