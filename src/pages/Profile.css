@@ -1,101 +1,310 @@
 .profile-page {
   min-height: calc(100vh - 64px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   background: #f9fafb;
   padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.profile-card {
+/* ── Form ── */
+.profile-form-card {
   background: #fff;
   border: 1px solid #e5e7eb;
   border-radius: 12px;
-  padding: 2rem 2.5rem;
+  padding: 2rem;
   width: 100%;
-  max-width: 420px;
-  text-align: center;
+  max-width: 720px;
 }
 
-.profile-avatar {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: #e6f1fb;
-  color: #185fa5;
-  font-size: 1.5rem;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 1rem;
+.form-header {
+  margin-bottom: 1.5rem;
 }
 
-.profile-name {
-  font-size: 1.3rem;
+.form-header h2 {
+  font-size: 1.25rem;
   font-weight: 600;
   color: #111827;
   margin-bottom: 4px;
 }
 
-.profile-email {
+.form-header p {
   font-size: 13px;
   color: #6b7280;
-  margin-bottom: 1.5rem;
 }
 
-.profile-section {
-  text-align: left;
-  border-top: 1px solid #f3f4f6;
-  padding-top: 1.25rem;
-  margin-bottom: 1.5rem;
-}
-
-.profile-section h3 {
-  font-size: 13px;
+.form-section-title {
+  font-size: 12px;
   font-weight: 600;
   color: #6b7280;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  margin-bottom: 1rem;
+  margin: 1.5rem 0 0.75rem;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #f3f4f6;
 }
 
-.profile-row {
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.form-group {
   display: flex;
-  justify-content: space-between;
-  padding: 8px 0;
-  border-bottom: 1px solid #f9fafb;
+  flex-direction: column;
+  gap: 4px;
 }
 
-.profile-label {
-  font-size: 13px;
-  color: #6b7280;
+.form-group.full-width {
+  grid-column: 1 / -1;
 }
 
-.profile-value {
+.form-group label {
   font-size: 13px;
   font-weight: 500;
+  color: #374151;
+}
+
+.label-hint {
+  font-weight: 400;
+  color: #9ca3af;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+  font-family: inherit;
   color: #111827;
-}
-
-.profile-active {
-  color: #059669;
-}
-
-.logout-btn {
-  width: 100%;
-  height: 40px;
   background: #fff;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #185fa5;
+}
+
+.form-group textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.input-disabled {
+  background: #f9fafb !important;
+  color: #9ca3af !important;
+  cursor: not-allowed;
+}
+
+.input-error {
+  border-color: #ef4444 !important;
+}
+
+.error-msg {
+  font-size: 11px;
   color: #ef4444;
-  border: 1.5px solid #ef4444;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 1.75rem;
+}
+
+.save-btn {
+  padding: 10px 24px;
+  background: #185fa5;
+  color: #fff;
+  border: none;
   border-radius: 8px;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
 }
 
-.logout-btn:hover {
-  background: #ef4444;
-  color: #fff;
+.save-btn:hover { background: #1a6fbe; }
+
+.cancel-btn {
+  padding: 10px 20px;
+  background: #fff;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover { background: #f9fafb; }
+
+/* ── Resume actions bar ── */
+.resume-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  width: 100%;
+  max-width: 720px;
+  margin-bottom: 1rem;
+}
+
+.edit-btn {
+  padding: 8px 18px;
+  background: #fff;
+  color: #185fa5;
+  border: 1.5px solid #185fa5;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.edit-btn:hover { background: #e6f1fb; }
+
+.logout-btn-sm {
+  padding: 8px 18px;
+  background: #fff;
+  color: #ef4444;
+  border: 1.5px solid #ef4444;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.logout-btn-sm:hover { background: #fef2f2; }
+
+/* ── Resume card ── */
+.resume-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 720px;
+}
+
+.resume-header {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  padding-bottom: 1.25rem;
+  border-bottom: 2px solid #185fa5;
+  margin-bottom: 1.25rem;
+}
+
+.resume-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #e6f1fb;
+  color: #185fa5;
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.resume-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.resume-role {
+  font-size: 14px;
+  color: #185fa5;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.resume-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.resume-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.resume-links a {
+  font-size: 12px;
+  color: #185fa5;
+  text-decoration: none;
+}
+
+.resume-links a:hover { text-decoration: underline; }
+
+.resume-section {
+  margin-bottom: 1.25rem;
+}
+
+.resume-section-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #185fa5;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+.resume-summary {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.resume-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.resume-skill-tag {
+  font-size: 12px;
+  padding: 4px 12px;
+  background: #e6f1fb;
+  color: #0c447c;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.resume-edu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.resume-edu-degree {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.resume-edu-college {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.resume-edu-year {
+  font-size: 13px;
+  color: #6b7280;
+  white-space: nowrap;
 }

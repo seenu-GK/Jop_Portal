@@ -1,0 +1,160 @@
+.saved-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.saved-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 0;
+  gap: 12px;
+  text-align: center;
+}
+
+.saved-empty h3 { font-size: 1.1rem; color: #374151; }
+.saved-empty p  { font-size: 13px; color: #9ca3af; }
+
+.saved-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.saved-header h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.saved-count {
+  font-size: 13px;
+  background: #e6f1fb;
+  color: #0c447c;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.saved-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.2s;
+}
+
+.saved-card:hover { border-color: #185fa5; }
+.saved-card.applied { background: #f0fdf4; border-color: #d1fae5; }
+
+.sc-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sc-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: #e6f1fb;
+  color: #185fa5;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid #bfdbfe;
+}
+
+.sc-info { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.sc-company { font-size: 13px; font-weight: 600; color: #374151; }
+.sc-location { font-size: 12px; color: #9ca3af; }
+
+.sc-unsave {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+.sc-unsave:hover { background: #e6f1fb; }
+
+.sc-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.sc-tags {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.sc-type {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.sc-type.fulltime   { background: #e6f1fb; color: #0c447c; }
+.sc-type.internship { background: #d1fae5; color: #065f46; }
+.sc-type.contract   { background: #fef3c7; color: #92400e; }
+
+.sc-salary { font-size: 12px; color: #6b7280; }
+
+.sc-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sc-skills span {
+  font-size: 11px;
+  padding: 3px 9px;
+  background: #f3f4f6;
+  color: #374151;
+  border-radius: 4px;
+}
+
+.sc-footer {
+  padding-top: 8px;
+  border-top: 1px solid #f3f4f6;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sc-apply {
+  padding: 7px 18px;
+  background: #185fa5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sc-apply:hover { background: #1a6fbe; }
+
+.sc-applied {
+  font-size: 13px;
+  font-weight: 500;
+  color: #059669;
+}
